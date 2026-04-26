@@ -1,0 +1,135 @@
+/* Import Khmer font */
+@import url('https://fonts.googleapis.com/css2?family=Noto+Sans+Khmer&display=swap');
+
+/* Body background with soft hearts */
+body {
+  margin: 0;
+  padding: 0;
+  font-family: "Noto Sans Khmer", sans-serif;
+
+  background: linear-gradient(135deg, #ffe6f0, #ffe0e9);
+  height: 100vh;
+  overflow-x: hidden;
+}
+
+/* Floating hearts */
+body::before {
+  content: "💖 💕 💗 💓 💞 💘";
+  position: fixed;
+  font-size: 30px;
+  animation: floatHearts 10s linear infinite;
+  opacity: 0.3;
+}
+
+@keyframes floatHearts {
+  0% {
+    top: 100%;
+    left: 0;
+  }
+  100% {
+    top: -10%;
+    left: 100%;
+  }
+}
+
+/* Main title */
+h1 {
+  text-align: center;
+  color: #d6336c;
+  margin-top: 30px;
+}
+
+/* Button */
+button {
+  display: block;
+  margin: 20px auto;
+  padding: 12px 25px;
+  border: none;
+  border-radius: 25px;
+  background-color: #ff4d6d;
+  color: white;
+  font-size: 16px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+button:hover {
+  background-color: #c9184a;
+}
+
+/* Love letter box */
+.text {
+  width: 70%;
+  margin: 20px auto;
+  padding: 25px;
+
+  background: #fffafc;
+  border-radius: 20px;
+
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.15);
+
+  font-size: 20px;
+  line-height: 1.9;
+  color: #333;
+
+  text-align: center;
+
+  /* Fade in animation */
+  animation: fadeIn 2s ease-in-out;
+}
+
+/* Fade animation */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(30px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* Typing effect */
+.text {
+  overflow: hidden;
+  white-space: normal;
+  border-right: 3px solid #ff4d6d;
+  animation: typing 4s steps(200, end), blink 0.8s infinite;
+}
+
+@keyframes typing {
+  from {
+    width: 0;
+  }
+  to {
+    width: 100%;
+  }
+}
+
+@keyframes blink {
+  50% {
+    border-color: transparent;
+  }
+}
+
+/* Sorry text */
+.text h1 {
+  color: #e63946;
+  font-size: 28px;
+  margin-top: 20px;
+  animation: pulse 1.5s infinite;
+}
+
+/* Heartbeat effect */
+@keyframes pulse {
+  0% {
+    transform: scale(1);
+  }
+  50% {
+    transform: scale(1.1);
+  }
+  100% {
+    transform: scale(1);
+  }
+}
