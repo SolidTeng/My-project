@@ -1,13 +1,88 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="en">
-  <head>
-    <meta charset="UTF-8" />
-    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>my-project</title>
-  </head>
-  <body>
-    <div id="root"></div>
-    <script type="module" src="/src/main.jsx"></script>
-  </body>
+<head>
+  <meta charset="UTF-8">
+  <title>Love Letter</title>
+
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Khmer&display=swap" rel="stylesheet">
+
+  <style>
+    body {
+      margin: 0;
+      font-family: "Noto Sans Khmer", sans-serif;
+      background: linear-gradient(135deg, #ffe6f0, #ffe0e9);
+      text-align: center;
+    }
+
+    h1 {
+      color: #d6336c;
+      margin-top: 30px;
+    }
+
+    button {
+      padding: 12px 25px;
+      border: none;
+      border-radius: 25px;
+      background-color: #ff4d6d;
+      color: white;
+      font-size: 16px;
+      cursor: pointer;
+    }
+
+    /* HIDE TEXT COMPLETELY BEFORE CLICK */
+    #greeting {
+      display: none;
+    }
+
+    .text {
+      width: 70%;
+      margin: 20px auto;
+      padding: 25px;
+      background: #fffafc;
+      border-radius: 20px;
+      box-shadow: 0 10px 25px rgba(0,0,0,0.15);
+
+      font-size: 20px;
+      line-height: 1.9;
+      color: #333;
+
+      animation: fadeIn 1.5s ease-in-out;
+    }
+
+    .text h1 {
+      color: #e63946;
+    }
+
+    @keyframes fadeIn {
+      from { opacity: 0; transform: translateY(20px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+  </style>
+</head>
+
+<body>
+
+  <h1>Do you want to know? Why I love you! ❤️</h1>
+  <button onclick="toggleGreeting()">Click it for answer</button>
+
+  <div id="greeting" class="text">
+    ពីព្រោះអ្នកជាមនុស្សដំបូងបង្អស់ដែលធ្វើអោយខ្ញុំមានអារម្មណ៍ថាមានក្ដីសុខបំផុតដែលមិនធ្លាប់មានពីមុនមក ហើយក៏ជាមនុស្សដំបូងដែលខ្ញុំស្រឡាញ់លើសពីជីវិតខ្ញុំផងដែរ​
+    ប៉ន្តែពេលនេះខ្ញុំបានបាត់បង់អ្នកហើយ។ ខ្ញុំមិនបន្ទោសអ្នកទេដែលចាកចេញពីខ្ញុំទៅ ពីព្រោះគ្រប់យ៉ាងវាជាកំហុសខ្ញុំខ្លួនឯងដែលតែងធ្វើរឿងមិនល្អដាក់អ្នក។
+    ខ្ញុំសុំទោសនៅរឿងកន្លងមកដែលបានធ្វើអោយអ្នកពិបាក។
+    <h1>សុំទោស🙏</h1>
+  </div>
+
+  <script>
+    function toggleGreeting() {
+      const box = document.getElementById("greeting");
+
+      if (box.style.display === "block") {
+        box.style.display = "none";
+      } else {
+        box.style.display = "block";
+      }
+    }
+  </script>
+
+</body>
 </html>
